@@ -1,0 +1,24 @@
+@font-face {
+    font-family: alte;
+    src: url(altehaasbold.ttf);
+}
+
+body {
+    background-color: black;
+    margin: 0 auto 0 auto;
+    width: 1024px;
+}
+
+.test {
+    background-color: #1a1210;
+    border-color: #ef350e;    
+    border-style: solid;
+    border-width: 4px;
+    padding: 8px;
+}
+
+h1 {
+    color: #ef350e;
+    font-family: alte;
+    text-align: right;
+}
