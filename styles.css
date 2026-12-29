@@ -1,62 +1,74 @@
-body { background-color: black; margin: 0 auto; width: 40%; }
-
-body * { background-color: #1a1210; margin: 0; padding: 0; }
-
-h1 { 
-    color: #ef350e; 
-    font-family: alte; 
-    font-size: 4em; 
-    margin: 8px 0px;
-    text-align: right;
-    padding: 0 8px;
-}
-
-.navbar-outer-outline-alignment-and-spacing {
-    border-color: #ef350e;
-    border-style: none none solid solid;
-    border-width: 2px;
-    float: right;
-    text-align: right;
-    width: fit-content;
-}
-
-.fake-inner-gap-for-navbar { 
-    border-color: black;
-    border-style: none none solid solid;
-    border-width: 8px; /* Make sure this matches h1 margin-bottom gap size */
-}
-
-.finally-the-navbar { 
-    list-style-type: none;
-    padding: 4px 8px;
-}
-
-.finally-the-navbar a {
-    color: #ef350e;
-    font-family: alte;
-    font-weight: 2em;
-    text-decoration: none;
-}
-
-.finally-the-navbar a:hover { text-decoration: underline; }
-
-.default-border {
-    border-style: solid;
-    border-color: #ef350e;
-    border-width: 2px;
-}
-
-.content-container {
-    padding: 4px 8px;
-}
-
-img {
-    width:100%;
+:root {
+    --background: #1a1210;  /* background */
+    --foreground: #241a15;  /* foreground */
+    --bd: 4px solid var(--og);  /* border template */
+    --mb: 8px;  /* margin bottom template */
+    --og: #ef350e;  /* sick orange */
+    --pd: 4px 8px;  /* padding template */
 }
 
 @font-face { font-family: alte; src: url(altehaasbold.ttf); }
 
-/* 
-#ef350e - orange
-#1a1210 - brown
-*/
+body { 
+    background-color: var(--background); 
+    max-width: 48em;
+    margin: 44px auto;
+}
+
+body * { 
+    background-color: var(--foreground); 
+    margin: 0; padding: 0;
+}
+
+h1 { 
+    border: var(--bd);
+    color: var(--og);
+    font-family: alte;
+    font-size: 5em;
+    margin-bottom: var(--mb);
+    padding: 0px 16px;
+    text-align: right;
+}
+
+ul {
+    border: var(--bd);
+    font-family: alte;
+    font-size: 1.8em;
+    list-style-type: none; 
+    text-align: right;
+    padding: var(--pd);
+}
+
+ul a {
+    color: var(--og);
+    text-decoration: none;
+}
+
+li > ul {
+    font-size: .7em;
+    border: none;
+}
+
+#out {
+    border-bottom: var(--bd);
+    border-left: var(--bd);
+    float: right;
+    width: min-content;
+}
+
+#inn {
+    border-bottom: 8px solid var(--background);
+    border-left: 8px solid var(--background);
+}
+
+#fill {
+    border: var(--bd);
+    margin-bottom: var(--mb);
+    padding: var(--pd);
+}
+
+#last {
+    text-align: center;
+    border: var(--bd);
+    padding: var(--pd);
+}

@@ -1,0 +1,63 @@
+body { 
+    background-color: black; 
+    margin: 0 16%; 
+}
+
+body * { 
+    background-color: #1a1210; 
+    color: #ef350e; 
+    font-family: alte;
+    margin: 0; 
+    padding: 0; 
+}
+
+h1 {    
+    font-size: 4em; 
+    margin: 8px 0px;
+    text-align: right;
+    padding: 0 8px;
+}
+
+.navbar-OuterOutline {
+    border-color: #ef350e;
+    border-style: none none solid solid;
+    border-width: 2px;
+    float: right;
+    text-align: right;
+    width: fit-content;
+}
+
+.navbar-InnerGap { 
+    border-color: black;
+    border-style: none none solid solid;
+    border-width: 8px; /* Make sure this matches h1 margin-bottom gap size */
+}
+
+.navbar { 
+    list-style-type: none;
+    padding: 4px 8px;
+}
+
+.navbar a {
+    font-weight: 2em;
+    text-decoration: none;
+}
+
+.navbar a:hover { text-decoration: underline; }
+
+.wb {
+    border-style: solid;
+    border-color: #ef350e;
+    border-width: 2px;
+}
+
+.content-container {
+    padding: 4px 8px;
+}
+
+@font-face { font-family: alte; src: url(altehaasbold.ttf); }
+
+/* 
+#ef350e - orange
+#1a1210 - brown
+*/
