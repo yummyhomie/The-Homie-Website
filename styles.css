@@ -7,7 +7,7 @@
     --pd: 4px 8px;  /* padding template */
 }
 
-@font-face { font-family: alte; src: url(altehaasbold.ttf); }
+@font-face { font-family: alte; src: url(files/altehaasbold.ttf); }
 
 body { 
     background-color: var(--background); 
@@ -42,6 +42,11 @@ ul {
 ul a {
     color: var(--og);
     text-decoration: none;
+}
+
+ul a:hover { 
+    text-decoration: underline; 
+    text-decoration-thickness: 2px;
 }
 
 li > ul {
