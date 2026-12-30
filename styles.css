@@ -63,12 +63,24 @@ li > ul {
 
 #fill {
     border: var(--bd);
+    min-height: 15em;
     margin-bottom: var(--mb);
-    padding: var(--pd);
+    padding: 8px;
 }
 
-#last {
+#fill > img {
+    float: left;
+    padding-bottom: 8px;
+    padding-right: 8px;
+    width: 11em;
+}
+
+#banners {
     text-align: center;
     border: var(--bd);
     padding: var(--pd);
+}
+
+#banners > img {
+    width: 4em;
 }

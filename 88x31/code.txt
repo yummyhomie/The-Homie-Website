@@ -1,0 +1,60 @@
+<script>
+    // Source - https://stackoverflow.com/a/71119548
+    // Posted by epascarello
+    // Retrieved 2026-12-29, License - CC BY-SA 4.0
+
+    const banners = [  
+    "88x31/4x3.gif",
+    "88x31/amd_powered.gif",
+    "88x31/anonymize.gif",
+    "88x31/anythingbut.gif",
+    "88x31/bestviewed16bit.gif",
+    "88x31/cd_rom.gif",
+    "88x31/code88x31_1.gif",
+    "88x31/computer.gif",
+    "88x31/csbanner.gif",
+    "88x31/cs.gif",
+    "88x31/css.gif",
+    "88x31/ctf.gif",
+    "88x31/digitalme.gif",
+    "88x31/duck.gif",
+    "88x31/email.gif",
+    "88x31/fckfb.gif",
+    "88x31/fckgoogle.gif",
+    "88x31/getbsod.gif",
+    "88x31/gnu-linux.gif",
+    "88x31/google_stand.gif",
+    "88x31/got_html.gif",
+    "88x31/hackerpowered.gif",
+    "88x31/hackers.gif",
+    "88x31/hatemac.jpg",
+    "88x31/hatems.jpg",
+    "88x31/htmldream.gif",
+    "88x31/i2p.gif",
+    "88x31/internetprivacy.gif",
+    "88x31/linux.gif",
+    "88x31/linux3.gif",
+    "88x31/linux_powered.gif",
+    "88x31/linuxnow.gif",
+    "88x31/linux-p.gif",
+    "88x31/nocookie.gif",
+    "88x31/pgp-now.gif",
+    "88x31/play_ctf.gif",
+    "88x31/pizza.gif",
+    "88x31/ravenow3.gif",
+    "88x31/screw.gif",
+    "88x31/scrubby.gif",
+    "88x31/secure.gif",
+    "88x31/shareware.gif",
+    "88x31/steam.gif",
+    "88x31/vim.gif",
+    "88x31/vim_a.gif",
+    "88x31/winxp.gif",
+    "88x31/www.gif"
+    ];
+
+    for (let x = 0; x < banners.length; x++) {            
+        const element = '<img src="' + banners[x] + '">'
+        document.querySelector('#banners').innerHTML += element;
+    }
+</script>
