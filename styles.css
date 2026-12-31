@@ -7,18 +7,17 @@
     --pd: 4px 8px;  /* padding template */
 }
 
-@font-face { font-family: alte; src: url(files/altehaasbold.ttf); }
+body { background-color: var(--background); margin: 44px auto; max-width: 48em; }
 
-body { 
-    background-color: var(--background); 
-    max-width: 48em;
-    margin: 44px auto;
+body.index {
+    margin: 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
 }
 
-body * { 
-    background-color: var(--foreground); 
-    margin: 0; padding: 0;
-}
+body * { background-color: var(--foreground); margin: 0; padding: 0; }
 
 h1 { 
     border: var(--bd);
@@ -32,29 +31,45 @@ h1 {
 
 ul {
     border: var(--bd);
+    border-top: none;
+    float: right;
     font-family: alte;
     font-size: 1.8em;
-    list-style-type: none; 
+    list-style-type: none;
+    margin-top: -12px;
+    margin-bottom: 8px;
     text-align: right;
     padding: var(--pd);
+    width: fit-content;
 }
 
-ul a {
+ul.index {
+    background-color: var(--background);
+    border: none;
+    float: none;
+    margin: 0 auto;
+    padding: 0;
+    text-align: center;
+}
+
+a {
     color: var(--og);
     text-decoration: none;
 }
 
 ul a:hover { 
     text-decoration: underline; 
-    text-decoration-thickness: 2px;
+    text-decoration-thickness: 4px;
 }
 
-li > ul {
-    font-size: .7em;
-    border: none;
+ul.index * { 
+    display: inline;
+    padding: 0 4px;
+    background-color: var(--background); 
 }
 
 #out {
+    background-color: var(--background);
     border-bottom: var(--bd);
     border-left: var(--bd);
     float: right;
@@ -73,19 +88,11 @@ li > ul {
     padding: 8px;
 }
 
-#fill > img {
-    float: left;
-    padding-bottom: 8px;
-    padding-right: 8px;
-    width: 11em;
-}
+@font-face { font-family: alte; src: url(files/altehaasbold.ttf); }
 
-#banners {
-    text-align: center;
-    border: var(--bd);
-    padding: var(--pd);
-}
-
-#banners > img {
-    width: 4em;
+/* CSS when viewpoint <= 600px */
+@media (max-width: 600px) {
+    body { margin: 8px 8px}
+    h1 { font-size: 3em; }
+    ul.pizza { font-size: 1em; }
 }

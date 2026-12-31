@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../styles.css">
+    <title>eleedee.net</title>
+</head>
+<body>
+    <a href="../index.html"><h1 href="../index.html">eleedee.net</h1></a>
+
+    <div id="out">
+        <div id="inn">
+            <ul class="pizza">
+                <li><a href="workinprogress.html">homelab</a></li>
+                <li><a href="pizza/">pizza</a></li>
+                <li><a href="workinprogress.html">about</a></li>
+                <li><a href="workinprogress.html">ctfs</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="fill" class="pizzas"></div>
+
+    <script>
+        const pizzas = [  
+            "pizzas/Apr1.png"
+        ];
+
+        for (let x = 0; x < pizzas.length; x++) {            
+            const element = '<img src="' + pizzas[x] + '">'
+            document.querySelector('.pizzas').innerHTML += element;
+        }
+    </script>
+</body>
+</html>
